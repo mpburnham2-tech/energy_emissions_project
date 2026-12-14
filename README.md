@@ -27,24 +27,35 @@ Given the availability of panel (longitudinal) data from the EIA dataset, the te
 •	Data Source: U.S. Energy Information Administration (EIA)
 •	Data Time Series: 1960-2020
 •	Data Geography: Washington State
+•	Link: https://www.eia.gov/state/seds/seds-data-complete.php#Consumption
 
 •	Data Variable: Total annual energy CO2 emissions (in million metric tons of CO2)
 •	Data Type: Numeric in tabular format (Excel)
 •	Data Source: U.S. EIA
 •	Data Time Series: 1960-2024
 •	Data Geography: Washington State
+•	Link: https://www.eia.gov/environment/emissions/state/
 
 •	Data Variable: Renewable energy production estimates by source -- annual (in billion Btu) [note: I will use this dataset to look separately at hydropower, wind, and solar energy]
 •	Data Type: Numeric in tabular format (CSV)
 •	Data Source: U.S. EIA
 •	Data Time Series: 1960-2024
 •	Data Geography: Washington State
+•	Link: https://www.eia.gov/state/seds/seds-data-complete.php#Production
 
 •	Data Variable: Per capita energy-related CO2 emissions -- annual (in metric tons of CO2) 
 •	Data Type: Numeric in tabular format (CSV)
 •	Data Source: U.S. EIA
 •	Data Time Series: 1960-2024
 •	Data Geography: Washington State
+•	Link: https://www.eia.gov/environment/emissions/state/
+
+Data Variable: Total Energy Consumption -- annual (in billion Btu) 
+•	Data Type: Numeric in tabular format (CSV)
+•	Data Source: U.S. EIA
+•	Data Time Series: 1960-2024
+•	Data Geography: Washington State
+•	Link: https://www.eia.gov/state/seds/seds-data-complete.php#Consumption
 
 ## CAPSTONE REPOSITORY ORGANIZATION
 
@@ -68,6 +79,8 @@ My repository contains the following initial folders:
 
 │   │   │   ├── total_energy_consumption_by_source.csv
 
+│   │   │   ├── total_energy_consumption.csv
+
 │   ├── clean_data/
 
 │   │   ├── clean_data_20261111/
@@ -83,6 +96,8 @@ My repository contains the following initial folders:
 │   │   │   ├── df_wa_total_energy_emissions.csv
 
 │   │   │   ├── df_wa_per_capita_emissions.csv
+
+│   │   │   ├── df_wa_total_energy_consumption.csv
 
 │   ├── analysis/
 
