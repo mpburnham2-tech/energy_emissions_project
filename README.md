@@ -28,7 +28,7 @@ Given the availability of panel (longitudinal) data from the EIA dataset, the te
 •	Data Time Series: 1960-2020
 •	Data Geography: Washington State
 •	Link: https://www.eia.gov/state/seds/seds-data-complete.php#Consumption
-•	Notes: I needed to filter the data to WA and will need to pivot the table long, so each row includes the year and total. There were no missing values.
+•	Notes: I needed to filter the data to WA and will need to pivot the table long, so each row includes the year and total. There were no missing values. To help answer my first research question, I plan to combine this dataset with total annual energy CO2 emissions to conduct correlational analysis. As a check, I also plan to combine this dataset with the per capita energy-related CO2 emissions dataset and conduct correlational analysis. 
 
 •	Data Variable and Units: Total annual energy CO2 emissions (in million metric tons of CO2)
 •	Data Type: Numeric in tabular format (Excel)
@@ -36,7 +36,7 @@ Given the availability of panel (longitudinal) data from the EIA dataset, the te
 •	Data Time Series: 1960-2024
 •	Data Geography: Washington State
 •	Link: https://www.eia.gov/environment/emissions/state/
-•	Notes: I needed to filter the data to WA and needed to pivot the table long, so each row includes the year and total. There were no missing values.
+•	Notes: I needed to filter the data to WA and needed to pivot the table long, so each row includes the year and total. There were no missing values. As a first analysis step, I combined this dataset with the total energy consumption data and conducted a correlation analysis.
 
 •	Data Variable and Units: Renewable energy production estimates by source -- annual (in billion Btu) [note: I will use this dataset to look separately at hydropower, wind, and solar energy]
 •	Data Type: Numeric in tabular format (CSV)
@@ -44,7 +44,7 @@ Given the availability of panel (longitudinal) data from the EIA dataset, the te
 •	Data Time Series: 1960-2024
 •	Data Geography: Washington State
 •	Link: https://www.eia.gov/state/seds/seds-data-complete.php#Production
-•	Notes: I needed to filter the data to WA and will need to pivot the table long, so each row includes the year and total. There were no missing values. For each of the four renewable sources, common annual data are only available from 2002 to 2020.
+•	Notes: I needed to filter the data to WA and will need to pivot the table long, so each row includes the year and total. There were no missing values. For each of the four renewable sources, common annual data are only available from 2002 to 2020. I plan to combine each renewable energy source with the per capita energy-relations dataset to conduct correlational analysis to help answer my second research question.
 
 •	Data Variable and Units: Per capita energy-related CO2 emissions -- annual (in metric tons of CO2) 
 •	Data Type: Numeric in tabular format (CSV)
