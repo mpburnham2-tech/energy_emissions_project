@@ -22,40 +22,45 @@ My second question: Which energy sources show the strongest associations with ch
 
 Given the availability of panel (longitudinal) data from the EIA dataset, the temporal and geographic scope of analysis for my first question will be 1960 to 2020 in the Washington. The temporal and geographic scope for my second question will be 2002 to 2020 in Washington, given more limited data availability. I plan to use the following data, which are all publicly available on the U.S. Energy Information Administration's website:
 
-•	Data Variable: Annual Renewable energy consumption (in billion Btu)
+•	Data Variable and Units: Annual Renewable energy consumption (in billion Btu)
 •	Data Type: Numeric in tabular format (CSV)
 •	Data Source: U.S. Energy Information Administration (EIA)
 •	Data Time Series: 1960-2020
 •	Data Geography: Washington State
 •	Link: https://www.eia.gov/state/seds/seds-data-complete.php#Consumption
+•	Notes: I needed to filter the data to WA and will need to pivot the table long, so each row includes the year and total. There were no missing values.
 
-•	Data Variable: Total annual energy CO2 emissions (in million metric tons of CO2)
+•	Data Variable and Units: Total annual energy CO2 emissions (in million metric tons of CO2)
 •	Data Type: Numeric in tabular format (Excel)
 •	Data Source: U.S. EIA
 •	Data Time Series: 1960-2024
 •	Data Geography: Washington State
 •	Link: https://www.eia.gov/environment/emissions/state/
+•	Notes: I needed to filter the data to WA and needed to pivot the table long, so each row includes the year and total. There were no missing values.
 
-•	Data Variable: Renewable energy production estimates by source -- annual (in billion Btu) [note: I will use this dataset to look separately at hydropower, wind, and solar energy]
+•	Data Variable and Units: Renewable energy production estimates by source -- annual (in billion Btu) [note: I will use this dataset to look separately at hydropower, wind, and solar energy]
 •	Data Type: Numeric in tabular format (CSV)
 •	Data Source: U.S. EIA
 •	Data Time Series: 1960-2024
 •	Data Geography: Washington State
 •	Link: https://www.eia.gov/state/seds/seds-data-complete.php#Production
+•	Notes: I needed to filter the data to WA and will need to pivot the table long, so each row includes the year and total. There were no missing values. For each of the four renewable sources, common annual data are only available from 2002 to 2020.
 
-•	Data Variable: Per capita energy-related CO2 emissions -- annual (in metric tons of CO2) 
+•	Data Variable and Units: Per capita energy-related CO2 emissions -- annual (in metric tons of CO2) 
 •	Data Type: Numeric in tabular format (CSV)
 •	Data Source: U.S. EIA
 •	Data Time Series: 1960-2024
 •	Data Geography: Washington State
 •	Link: https://www.eia.gov/environment/emissions/state/
+•	Notes: I needed to filter the data to WA and will need to pivot the table long, so each row includes the year and total. There were no missing values.
 
-•	Data Variable: Total Energy Consumption -- annual (in billion Btu) 
+•	Data Variable in Units: Total Energy Consumption -- annual (in billion Btu) 
 •	Data Type: Numeric in tabular format (CSV)
 •	Data Source: U.S. EIA
 •	Data Time Series: 1960-2024
 •	Data Geography: Washington State
 •	Link: https://www.eia.gov/state/seds/seds-data-complete.php#Consumption
+•	Notes: I needed to filter the data to WA and will need to pivot the table long, so each row includes the year and total. There were no missing values.
 
 ## CAPSTONE REPOSITORY ORGANIZATION
 
