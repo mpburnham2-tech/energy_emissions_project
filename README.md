@@ -64,7 +64,7 @@ Given the availability of panel (longitudinal) data from the EIA dataset, the te
 
 ## CAPSTONE REPOSITORY ORGANIZATION
 
-My repository contains the following initial folders:
+My repository contains the following folders:
 
 ├── data/
 
@@ -106,11 +106,13 @@ My repository contains the following initial folders:
 
 │   ├── analysis/
 
-│   │   ├── data_analysis_2026DATE
+│   │   ├── data_analysis_20261111
 
 │   │   ├── scripts_20261109
 
-│   │   │   ├── project_folder_setup
+│   │   │   ├── 1_project_folder_setup
+
+│   │   │   ├── 2_data_processing
 
 │   ├── metadata/
 
@@ -121,7 +123,7 @@ My repository contains the following initial folders:
 │   ├── archive/
 
 │   ├── outputs/
-• Raw data
+
 
 As my capstone progresses, I may adjust my folder structure and the files within.
 
