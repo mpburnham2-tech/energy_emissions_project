@@ -147,6 +147,3 @@ My repository contains the following folders:
 19) To ensure someone else could reproduce my analysis, I created this ordered list of all steps I’m taking throughout the project and added it to my README. This will help ensure that someone new to my repo could follow them. Also, I clearly labeled the steps within my scripts and completed them in the same order for each dataset. All necessary scripts and files are included in my repo. 
 
 
-
-As my capstone progresses, I may adjust my folder structure and the files within.
-
